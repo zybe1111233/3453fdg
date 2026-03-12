@@ -1,0 +1,5 @@
+{
+  "name": "Video Matcher Pro",
+  "description": "AI-powered video snippet matching using GPU and Faiss, with Jianying draft export.",
+  "requestFramePermissions": []
+}
